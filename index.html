@@ -4,106 +4,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Super Cool Viking</title>
-
-    <!-- favicon -->
     <link rel="icon" type="image/x-icon" href="assets/images/placeholder.jpeg">
-
-    <!-- stylesheet -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
-    <!-- slider -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-
+    <!-- cursor -->
+     <style>
+        /* Viking Helmet - https://www.cursors-4u.com/cursor/oth216 */
+*       {
+            cursor: url('https://cdn.cursors-4u.net/previews/viking-helmet-b02edb49-32.webp') 32 32, auto !important;
+        }
+        /* End www.Cursors-4U.com Code */
+     </style>
 </head>
 <body>
-     <!-- main content -->
-      <main>
-        <section id="landing">
-            <div class="landing-content">
-                <a class="bttn" href="#download">Download Now</a>
+    <audio id="background-music" src="assets/audio/music-bg.mp3" loop preload="auto"></audio>
+    <button id="music-toggle" class="music-toggle" type="button" title="Play background music">
+        <span>♫</span>
+    </button>
+    <header class="site-header">
+        <a class="site-title" href="#home">The Super Cool Viking</a>
+        <nav -label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#download">Download</a>
+            <a href="#community">Discord</a>
+        </nav>
+    </header>
+
+    <main id="home" class="parchment-page">
+
+        <!-- image slider -->
+        <section class="hero-slider">
+            <div class="gallery">
+
+                <button class="swiper-button-prev" type="button" aria-label="Previous slide"></button>
+
+                <!-- slider content -->
+                <div class="aboutSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- demo vid -->
+                        <div class="swiper-slide"><div class="card-item"><video controls playsinline preload="metadata"><source src="assets/tscv-demo.mp4" type="video/mp4">Your browser does not support embedded video.</video></div></div>
+
+                        <div class="swiper-slide"><div class="card-item"><img src="assets/images/tscv-demo1.png" alt="Field artwork from The Super Cool Viking"></div></div>
+
+                        <div class="swiper-slide"><div class="card-item"><img src="assets/images/tscv-villager.png" alt="Villager artwork from The Super Cool Viking"></div></div>
+
+                        <div class="swiper-slide"><div class="card-item"><img src="assets/images/TSCVG_cover.png" alt="Title screen artwork from The Super Cool Viking"></div></div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <button class="swiper-button-next" type="button" aria-label="Next slide"></button>
             </div>
         </section>
 
-        <section id="about">
-
-            <!-- Smooth SVG curve overlaps the bottom of the landing section. -->
-            <div id="about-curve" aria-hidden="true">
-                <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
-                    <path fill="#4D603A" d="M0,200 C400,0 1000,0 1440,200 L1440,200 L0,200 Z"></path>
-                </svg>
-            </div>
-
-            <!-- about content -->
-            <div class="about-content">
-                <h1>About the Viking</h1>
+        <section class="intro-grid">
+            <!-- news/updates box -->
+            <article class="news-panel">
+                <h2>News</h2>
+                <ul>
+                    <li><time datetime="2026-12-07">12/07/26</time><span>More Viking news coming soon!</span></li>
+                    <li><time datetime="2026-12-07">12/07/26</time><span>More Viking news coming soon!</span></li>
+                    <li><time datetime="2026-12-07">12/07/26</time><span>More Viking news coming soon!</span></li>
+                </ul>
+            </article>
+            <!-- intro -->
+            <article class="welcome-copy">
+                <h1>Welcome to Keld</h1>
                 <p>After a long day at work you sit down to play your favorite visual novel about the thrilling world of vikings. Until... you get sucked in? You now find yourself off the coast of a Nordic seaside town where you must navigate a new city, culture, friends, and your way back home.</p>
+                <a class="download-button" href="#download">Download</a>
+            </article>
+        </section>
 
-
-                <!-- image carousel -->
-                <div class="gallery">
-                    <button class="swiper-button-prev" type="button" aria-label="Previous slide"></button>
-                    <!-- swiper code -->
-                     <div class="container aboutSwiper">
-                        
-                        <!-- image slides -->
-                         <div class="swiper-wrapper">
-
-                            <div class="card-item swiper-slide">
-                                <img src="assets/images/TSCVG_cover.png" alt="Placeholder image">
-                            </div>
-
-                            <div class="card-item swiper-slide">
-                                <img src="assets/images/tscv-demo1.png" alt="Placeholder image">
-                            </div>
-
-                            <div class="card-item swiper-slide">
-                                <img src="assets/images/placeholder.jpeg" alt="Placeholder image">
-                            </div>
-
-                            <div class="card-item swiper-slide">
-                                <img src="assets/images/placeholder.jpeg" alt="Placeholder image">
-                            </div>                            
-                         </div>
-
-                         <!-- slider nav -->
-                        <div class="swiper-pagination"></div>
-
-                     </div>
-                    <button class="swiper-button-next" type="button" aria-label="Next slide"></button>
+        <section id="community" class="community-section">
+            <div class="community-copy">
+                <h2>Our Community</h2>
+                <p>For more TSCV content, updates, and community content, visit our official Discord server and social media pages:</p>
+                <div class="community-links">
+                    <button class="community-button" type="button">
+                        <img src="assets/images/discord-btn.png" alt="Discord">
+                    </button>
+                    <button class="community-button" type="button">
+                        <img src="assets/images/ig-btn.png" alt="Instagram">
+                    </button>
                 </div>
             </div>
-
+            <img class="community-villager" src="assets/images/villager.png" alt="A Viking character holding a pitchfork">
         </section>
+    </main>
 
-        <div class="team-download">
-        <section id="team">
-            <h2><img class="team-heading-image" src="assets/images/tscv-heading.png" alt="TSCV Studios"></h2>
-            <div class="team-row">
-                <img src="assets/images/placeholder.jpeg" alt="Team member image placeholder" class="team-image tilted-left">
-                <div class="team-copy"><h3>The Team</h3><p>TSCV is a small team based in Orlando, FL. We focus on building immersive visual novels for everyone to enjoy! Thank you to Sophia, Victoria, CT, Brooke, and Tiffany for coordinating and producing The Super Cool Viking together,</p></div>
-            </div>
-            <div class="team-row team-row-reverse">
-                <img src="assets/images/placeholder.jpeg" alt="Team member image placeholder" class="team-image tilted-right">
-                <div class="team-copy"><h3>Our Community</h3><p>For more TSCV content, updates, and community content, visit our official Discord server and social media pages:</p></div>
-            </div>
-        </section>
-
-        <section id="download">
-            <h2>Play Now</h2>
-            <a class="bttn" href="#download">Download on Steam</a>
-        </section>
-        </div>
-
-      </main>
-
-    <footer>
-        <!-- footer -->
-    </footer>
-    
-    <!-- scripts -->
-        <!-- slider js -->
-        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
-        <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
